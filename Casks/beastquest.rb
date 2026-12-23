@@ -18,8 +18,8 @@ cask "beastquest" do
   app "BeastQuest.app"
 
   caveats <<~EOS
-    Artix Entertainment bans botting. Using BeastQuest can get your
-    account suspended or permanently banned.
+    Artix's rules don't allow botting, so there is some risk to your
+    account. Use it at your own discretion.
 
     BeastQuest is not signed with an Apple developer certificate, so
     macOS blocks it the first time. Open it once, then go to

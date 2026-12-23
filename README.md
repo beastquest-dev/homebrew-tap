@@ -8,8 +8,8 @@ brew install --cask beastquest-dev/tap/beastquest
 
 macOS blocks the app the first time, because it is not signed with an Apple developer certificate. Open it once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
 
-> [!WARNING]
-> **Artix Entertainment bans botting.** Using BeastQuest can get your account suspended or permanently banned.
+> [!NOTE]
+> Artix's rules don't allow botting, so there is some risk to your account. Use it at your own discretion.
 
 Update with `brew upgrade --cask beastquest`. Remove with `brew uninstall --cask beastquest`.
 
