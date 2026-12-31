@@ -1,6 +1,6 @@
 cask "beastquest" do
-  version "1.2.2"
-  sha256 "35fede977cd7d0b91462465e57da2d4a864042059bc56597488c64fa49d86293"
+  version "1.2.3"
+  sha256 "42d43e897b5f3aa5393c72ee3681af69ab032e12e0010be2e65869460d8b8e67"
 
   url "https://github.com/beastquest-dev/BeastQuest/releases/download/v#{version}/BeastQuest-#{version}-arm64.dmg"
   name "BeastQuest"
